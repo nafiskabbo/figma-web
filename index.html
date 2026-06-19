@@ -1,0 +1,464 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Events | Mining.com.au</title>
+    <meta
+      name="description"
+      content="Responsive vanilla HTML, CSS, and JavaScript implementation of the Mining.com.au Events page from Figma."
+    >
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Montserrat:wght@700&family=Oswald:wght@500;700&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="breaking-bar" role="status">
+        <div class="breaking-bar__inner">
+          <div class="breaking-bar__left">
+            <strong>Breaking</strong>
+            <div class="breaking-bar__copy">
+              <span class="breaking-headline">Amazon to buy Globalstar to bolster Leo satellite business</span>
+              <span class="breaking-dot" aria-hidden="true"></span>
+              <span class="muted">15 minutes ago</span>
+            </div>
+          </div>
+          <button class="icon-button close-breaking" type="button" aria-label="Dismiss breaking news">
+            <img src="assets/ic_close.svg" alt="" width="24" height="24">
+          </button>
+        </div>
+      </div>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a class="brand" href="#" aria-label="Mining.com.au home">
+          <img class="brand-logo" src="assets/logo.svg" alt="" width="150" height="35">
+        </a>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu">
+          <span class="visually-hidden">Toggle menu</span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="primary-menu" id="primary-menu">
+          <a class="is-active" href="#">Home</a>
+          <a href="#">Commodities</a>
+          <a href="#">Regions</a>
+          <a href="#">Events</a>
+          <a href="#">Video</a>
+          <a href="#">Watchlist</a>
+          <a href="#">View More</a>
+        </div>
+
+        <div class="nav-actions">
+          <button class="search-button" type="button" aria-label="Search">
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <path d="m21 21-4.3-4.3m2.3-5.2a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0Z"></path>
+            </svg>
+          </button>
+          <a class="sign-in" href="#">Sign In</a>
+        </div>
+      </nav>
+
+      <div class="market-ticker" aria-label="Market ticker">
+        <div class="market-ticker__track">
+          <div class="ticker-item">
+            <span class="ticker-label">Rio.AX 118.32</span>
+            <span class="ticker-change up">
+              <img src="assets/ic_chart_up.svg" alt="" width="40" height="12">
+              <b>+1.54%</b>
+            </span>
+          </div>
+          <span class="ticker-divider" aria-hidden="true"></span>
+          <div class="ticker-item">
+            <span class="ticker-label">Rio.AX 118.32</span>
+            <span class="ticker-change down">
+              <img src="assets/ic_chart_down.svg" alt="" width="40" height="12">
+              <b>-0.77%</b>
+            </span>
+          </div>
+          <span class="ticker-divider" aria-hidden="true"></span>
+          <div class="ticker-item">
+            <span class="ticker-label">Rio.AX 118.32</span>
+            <span class="ticker-change up">
+              <img src="assets/ic_chart_up.svg" alt="" width="40" height="12">
+              <b>+1.54%</b>
+            </span>
+          </div>
+          <span class="ticker-divider" aria-hidden="true"></span>
+          <div class="ticker-item">
+            <span class="ticker-label">Rio.AX 118.32</span>
+            <span class="ticker-change down">
+              <img src="assets/ic_chart_down.svg" alt="" width="40" height="12">
+              <b>-0.77%</b>
+            </span>
+          </div>
+          <span class="ticker-divider" aria-hidden="true"></span>
+          <div class="ticker-item">
+            <span class="ticker-label">Rio.AX 118.32</span>
+            <span class="ticker-change up">
+              <img src="assets/ic_chart_up.svg" alt="" width="40" height="12">
+              <b>+1.54%</b>
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <div class="wire-strip" aria-label="Newswire">
+        <div class="wire-logo">
+          <img src="assets/ic_mdf_logo.svg" alt="MDF Global" width="171" height="34">
+        </div>
+        <article>
+          <p>$2.6 million raise fuels American Uranium's grow...</p>
+          <small><b>Gold</b> Sep 29, 2026</small>
+        </article>
+        <article>
+          <p><em>Exclusive</em> $2.6 million raise fuels American Uranium's...</p>
+          <small><b>Gold</b> Sep 29, 2026</small>
+        </article>
+        <article>
+          <p>$2.6 million raise fuels American Uranium's grow...</p>
+          <small><b>Gold</b> Sep 29, 2026</small>
+        </article>
+        <button class="wire-next" type="button" aria-label="Next newswire item">›</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="page-title">
+        <div class="hero-content">
+          <h1 id="page-title">Events</h1>
+          <p>
+            Connect with the global mining community at leading conferences, expos, webinars, and industry
+            gatherings. Discover insights, build relationships, and stay ahead of the latest opportunities
+            and trends.
+          </p>
+        </div>
+      </section>
+
+      <section class="events-page" aria-labelledby="events-title">
+        <div class="container">
+          <nav class="breadcrumbs" aria-label="Breadcrumb">
+            <a href="#" aria-label="Home">
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M3 10.8 12 3l9 7.8v8.7a1.5 1.5 0 0 1-1.5 1.5h-5v-6h-5v6h-5A1.5 1.5 0 0 1 3 19.5v-8.7Z"></path>
+              </svg>
+            </a>
+            <span>Home</span>
+            <span>Events</span>
+          </nav>
+
+          <header class="section-header">
+            <div class="section-title">
+              <span aria-hidden="true"></span>
+              <h2 id="events-title">Explore Events</h2>
+            </div>
+            <span class="section-line" aria-hidden="true"></span>
+          </header>
+
+          <div class="event-filters" aria-label="Event filters">
+            <label class="event-search">
+              <span class="visually-hidden">Search events</span>
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="m21 21-4.3-4.3m2.3-5.2a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0Z"></path>
+              </svg>
+              <input type="search" placeholder="Search events...">
+            </label>
+            <button class="filter is-active" type="button">All</button>
+            <button class="filter" type="button">Conferences</button>
+            <button class="filter" type="button">Webinars</button>
+            <button class="filter" type="button">Expos</button>
+            <button class="filter" type="button">Networking</button>
+            <button class="filter" type="button">Free Events</button>
+            <button class="filter" type="button">Paid Events</button>
+            <button class="filter" type="button">Live Events</button>
+          </div>
+
+          <div class="events-grid">
+            <article class="event-card is-live">
+              <div class="event-date" aria-hidden="true">
+                <div class="event-date-content">
+                  <div class="event-month">
+                    <img src="assets/ic_calendar.svg" alt="" width="16" height="16">
+                    <span>May</span>
+                  </div>
+                  <strong>5</strong>
+                  <small>2026</small>
+                </div>
+              </div>
+              <div class="event-body">
+                <div class="event-topline">
+                  <span class="status is-live"><img src="assets/ic_signal.svg" alt="" width="20" height="20"> Live</span>
+                  <span class="time"><img src="assets/ic_clock.svg" alt="" width="20" height="20"> Ongoing</span>
+                </div>
+                <h3>Resources &amp; Investment Expo 2026</h3>
+                <p>Connect with top investors and resource companies at this high-impact expo. Gain insights into market trends and uncover new investment opportunities.</p>
+                <ul class="event-meta">
+                  <li><img src="assets/ic_location.svg" alt=""> Melbourne, VIC</li>
+                  <li><img src="assets/ic_microphone.svg" alt=""> Conference</li>
+                  <li><img src="assets/ic_ticket.svg" alt=""> FREE</li>
+                </ul>
+                <div class="event-actions">
+                  <a href="#">Join Now</a>
+                  <button class="bookmark" type="button" aria-label="Save event"><img src="assets/ic_bookmark.svg" alt=""></button>
+                </div>
+              </div>
+            </article>
+
+            <article class="event-card">
+              <div class="event-date" aria-hidden="true">
+                <div class="event-date-content">
+                  <div class="event-month">
+                    <img src="assets/ic_calendar.svg" alt="" width="16" height="16">
+                    <span>May</span>
+                  </div>
+                  <strong>5</strong>
+                  <small>2026</small>
+                </div>
+              </div>
+              <div class="event-body">
+                <div class="event-topline">
+                  <span class="status">Upcoming</span>
+                  <span class="time urgent"><img src="assets/ic_clock.svg" alt="" width="20" height="20"> In 22 hours</span>
+                </div>
+                <h3>Diggers &amp; Dealings Mining Forum</h3>
+                <p>Join industry leaders, investors, and innovators at Australia's premier mining forum. Explore new opportunities, hear expert insights, and connect with key decision-makers.</p>
+                <ul class="event-meta">
+                  <li><img src="assets/ic_globe.svg" alt=""> Remote</li>
+                  <li><img src="assets/ic_display.svg" alt=""> Webinar</li>
+                  <li><img src="assets/ic_ticket.svg" alt=""> $300.00</li>
+                </ul>
+                <div class="event-actions">
+                  <a href="#">Join Now</a>
+                  <button class="bookmark" type="button" aria-label="Save event"><img src="assets/ic_bookmark.svg" alt=""></button>
+                </div>
+              </div>
+            </article>
+
+            <article class="event-card">
+              <div class="event-date" aria-hidden="true">
+                <div class="event-date-content">
+                  <div class="event-month">
+                    <img src="assets/ic_calendar.svg" alt="" width="16" height="16">
+                    <span>May</span>
+                  </div>
+                  <strong>5</strong>
+                  <small>2026</small>
+                </div>
+              </div>
+              <div class="event-body">
+                <div class="event-topline">
+                  <span class="status">Upcoming</span>
+                  <span class="time"><img src="assets/ic_clock.svg" alt="" width="20" height="20"> In 2 days</span>
+                </div>
+                <h3>Future of Mining Conference Live</h3>
+                <p>Explore the future of mining through interactive sessions, digital networking, and expert-led talks focused on innovation and sustainability.</p>
+                <ul class="event-meta">
+                  <li><img src="assets/ic_location.svg" alt=""> Kalgoorlie, WA</li>
+                  <li><img src="assets/ic_flag.svg" alt=""> Summit</li>
+                  <li><img src="assets/ic_ticket.svg" alt=""> $300.00</li>
+                </ul>
+                <div class="event-actions">
+                  <a href="#">Join Now</a>
+                  <button class="bookmark" type="button" aria-label="Save event"><img src="assets/ic_bookmark.svg" alt=""></button>
+                </div>
+              </div>
+            </article>
+
+            <article class="event-card">
+              <div class="event-date" aria-hidden="true">
+                <div class="event-date-content">
+                  <div class="event-month">
+                    <img src="assets/ic_calendar.svg" alt="" width="16" height="16">
+                    <span>May</span>
+                  </div>
+                  <strong>5</strong>
+                  <small>2026</small>
+                </div>
+              </div>
+              <div class="event-body">
+                <div class="event-topline">
+                  <span class="status">Upcoming</span>
+                  <span class="time"><img src="assets/ic_clock.svg" alt="" width="20" height="20"> In 6 days</span>
+                </div>
+                <h3>International Mining Leaders Forum</h3>
+                <p>Join global experts online for in-depth discussions on mining, sustainability, and future demand. Learn from anywhere with live sessions and Q&amp;A.</p>
+                <ul class="event-meta">
+                  <li><img src="assets/ic_globe.svg" alt=""> Remote</li>
+                  <li><img src="assets/ic_display.svg" alt=""> Webinar</li>
+                  <li><img src="assets/ic_ticket.svg" alt=""> $300.00</li>
+                </ul>
+                <div class="event-actions">
+                  <a href="#">Join Now</a>
+                  <button class="bookmark" type="button" aria-label="Save event"><img src="assets/ic_bookmark.svg" alt=""></button>
+                </div>
+              </div>
+            </article>
+
+            <article class="event-card">
+              <div class="event-date" aria-hidden="true">
+                <div class="event-date-content">
+                  <div class="event-month">
+                    <img src="assets/ic_calendar.svg" alt="" width="16" height="16">
+                    <span>May</span>
+                  </div>
+                  <strong>5</strong>
+                  <small>2026</small>
+                </div>
+              </div>
+              <div class="event-body">
+                <div class="event-topline">
+                  <span class="status">Upcoming</span>
+                  <span class="time"><img src="assets/ic_clock.svg" alt="" width="20" height="20"> In 2 days</span>
+                </div>
+                <h3>Future of Mining Conference Live</h3>
+                <p>Explore the future of mining through interactive sessions, digital networking, and expert-led talks focused on innovation and sustainability.</p>
+                <ul class="event-meta">
+                  <li><img src="assets/ic_location.svg" alt=""> Kalgoorlie, WA</li>
+                  <li><img src="assets/ic_flag.svg" alt=""> Summit</li>
+                  <li><img src="assets/ic_ticket.svg" alt=""> $300.00</li>
+                </ul>
+                <div class="event-actions">
+                  <a href="#">Join Now</a>
+                  <button class="bookmark" type="button" aria-label="Save event"><img src="assets/ic_bookmark.svg" alt=""></button>
+                </div>
+              </div>
+            </article>
+
+            <article class="event-card">
+              <div class="event-date" aria-hidden="true">
+                <div class="event-date-content">
+                  <div class="event-month">
+                    <img src="assets/ic_calendar.svg" alt="" width="16" height="16">
+                    <span>May</span>
+                  </div>
+                  <strong>5</strong>
+                  <small>2026</small>
+                </div>
+              </div>
+              <div class="event-body">
+                <div class="event-topline">
+                  <span class="status">Upcoming</span>
+                  <span class="time urgent"><img src="assets/ic_clock.svg" alt="" width="20" height="20"> In 22 hours</span>
+                </div>
+                <h3>Diggers &amp; Dealings Mining Forum</h3>
+                <p>Join industry leaders, investors, and innovators at Australia's premier mining forum. Explore new opportunities, hear expert insights, and connect with key decision-makers.</p>
+                <ul class="event-meta">
+                  <li><img src="assets/ic_globe.svg" alt=""> Remote</li>
+                  <li><img src="assets/ic_display.svg" alt=""> Webinar</li>
+                  <li><img src="assets/ic_ticket.svg" alt=""> $300.00</li>
+                </ul>
+                <div class="event-actions">
+                  <a href="#">Join Now</a>
+                  <button class="bookmark" type="button" aria-label="Save event"><img src="assets/ic_bookmark.svg" alt=""></button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <nav class="pagination" aria-label="Pagination">
+            <a class="current" href="#">1</a>
+            <a href="#">2</a>
+            <a href="#">3</a>
+            <span>....</span>
+            <a class="next" href="#">Next <span aria-hidden="true">→</span></a>
+          </nav>
+        </div>
+      </section>
+
+      <section class="cta">
+        <div>
+          <h2>Stay Ahead of the Mining Market</h2>
+          <p>Real-time news, commodity moves, and analysis.</p>
+          <div class="cta-actions">
+            <a class="button light" href="#">Latest Analysis</a>
+            <a class="button teal" href="#">Get Market Alerts</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <img class="footer-watermark" src="assets/ic_footer_logo.svg" alt="" aria-hidden="true">
+      <section class="newsletter" aria-labelledby="newsletter-title">
+        <div>
+          <h2 id="newsletter-title">Subscribe to our Newsletter</h2>
+          <p>Daily news and expert analysis, it's free to subscribe.</p>
+        </div>
+        <form>
+          <label>
+            <span class="visually-hidden">Full name</span>
+            <input type="text" placeholder="Full Name">
+          </label>
+          <label>
+            <span class="visually-hidden">Email address</span>
+            <input type="email" placeholder="Enter email address">
+          </label>
+          <button type="submit">Subscribe</button>
+          <small>Read about our <a href="#">privacy policy.</a></small>
+        </form>
+      </section>
+
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a class="brand" href="#">
+            <img class="brand-logo" src="assets/logo.svg" alt="Mining.com.au" width="173" height="40">
+          </a>
+          <p>Delivering insights on commodities, regions, and global markets through expert analysis, articles, and events.</p>
+          <div class="socials" aria-label="Social links">
+            <a href="#" aria-label="X"><img src="assets/ic_x.svg" alt="" width="32" height="32"></a>
+            <a href="#" aria-label="LinkedIn"><img src="assets/ic_linkedln.svg" alt="" width="32" height="32"></a>
+            <a href="#" aria-label="YouTube"><img src="assets/ic_yt.svg" alt="" width="32" height="32"></a>
+            <a href="#" aria-label="Facebook"><img src="assets/ic_fb.svg" alt="" width="32" height="32"></a>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <section>
+            <h3>Explore</h3>
+            <a href="#">Home</a>
+            <a href="#">Articles</a>
+            <a href="#">Videos</a>
+            <a href="#">Events <b class="badge-teal">+2 NEW</b></a>
+            <a href="#">Company</a>
+          </section>
+          <section>
+            <h3>Categories</h3>
+            <a href="#">Commodity</a>
+            <a href="#">Region</a>
+          </section>
+          <section>
+            <h3>Events</h3>
+            <a href="#">Events Overview <b class="badge-live"><img src="assets/ic_signal.svg" alt="" width="14" height="14"> LIVE</b></a>
+            <a href="#">Upcoming Events</a>
+            <a href="#">Past Events</a>
+          </section>
+          <section>
+            <h3>Company</h3>
+            <a href="#">Team</a>
+            <a href="#">Authors</a>
+            <a href="#">Presenters</a>
+            <a href="#">Contributers</a>
+            <a href="#">Advertise</a>
+            <a href="#">Contact Us</a>
+            <a href="#">Help Centre</a>
+            <a href="#">Careers <b class="badge-teal">HIRING</b></a>
+          </section>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Mining.com.au All rights reserved.</span>
+        <span><a href="#">Privacy Policy</a> <a href="#">Terms &amp; Conditions</a></span>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
